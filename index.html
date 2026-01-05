@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Carnival 2026</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Baloo+2:wght@500;600&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-bg-decor"></div>
+
+  <div class="app">
+    <!-- NAVBAR -->
+    <header class="top-nav">
+      <div class="brand">
+        <div class="brand-logo">CF</div>
+        <div>
+          <h1>Campus Carnival</h1>
+          <p>Annual College Fest 2026</p>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#events">Events</a>
+        <a href="#register">Register</a>
+        <a href="#registrations">Registrations</a>
+      </nav>
+    </header>
+
+    <!-- HERO + COUNTDOWN -->
+    <section class="hero" id="hero">
+      <div class="hero-left">
+        <h2>Lights, Music & Memories!</h2>
+        <p>Be part of the most vibrant college fest of the year. Competitions, concerts, and infinite fun.</p>
+
+        <div class="hero-tagline">
+          <span class="pill pill-primary">3 Days of Non-stop Events</span>
+          <span class="pill pill-outline">10+ Competitions</span>
+        </div>
+
+        <div class="countdown" id="countdown">
+          <div class="cd-box">
+            <span class="cd-number" id="days">00</span>
+            <span class="cd-label">Days</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-number" id="hours">00</span>
+            <span class="cd-label">Hours</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-number" id="minutes">00</span>
+            <span class="cd-label">Minutes</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-number" id="seconds">00</span>
+            <span class="cd-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="event-highlight">
+          <p class="eyebrow">Featured Event</p>
+          <h3 id="highlight-name">Headliner Night</h3>
+          <p id="highlight-date" class="highlight-sub">25 Jan 2026 • Main Ground</p>
+          <p class="highlight-note">Register now and grab your fest pass at the registration desk.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS LIST -->
+    <section class="panel" id="events">
+      <div class="panel-header">
+        <h2>Fest Events Line-up</h2>
+        <span class="badge" id="event-count">0 events</span>
+      </div>
+
+      <div class="events-grid" id="events-grid">
+        <!-- JS will inject event cards -->
+      </div>
+    </section>
+
+    <!-- REGISTRATION FORM -->
+    <section class="panel panel-register" id="register">
+      <h2>Register for an Event</h2>
+      <form id="register-form">
+        <div class="form-row">
+          <label for="student-name">Full Name</label>
+          <input type="text" id="student-name" placeholder="Enter your name" required />
+        </div>
+
+        <div class="form-row">
+          <label for="student-email">Email</label>
+          <input type="email" id="student-email" placeholder="you@college.edu" required />
+        </div>
+
+        <div class="form-row">
+          <label for="department">Department</label>
+          <input type="text" id="department" placeholder="CSE, ECE, BBA, ..." />
+        </div>
+
+        <div class="form-row">
+          <label for="event-select">Choose Event</label>
+          <select id="event-select" required>
+            <!-- JS will fill options -->
+          </select>
+        </div>
+
+        <button type="submit" class="btn-primary">Submit Registration</button>
+      </form>
+
+      <p class="success-text" id="success-text" style="display: none;">
+        Registration saved! Check the list below for your entry.
+      </p>
+    </section>
+
+    <!-- REGISTRATION LIST -->
+    <section class="panel panel-registrations" id="registrations">
+      <div class="panel-header">
+        <h2>All Registrations</h2>
+        <span class="badge" id="reg-count">0 registrations</span>
+      </div>
+
+      <div class="registration-list-wrapper">
+        <table class="registration-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Dept</th>
+              <th>Event</th>
+            </tr>
+          </thead>
+          <tbody id="reg-table-body">
+            <!-- Rows from JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
